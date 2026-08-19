@@ -1,0 +1,1 @@
+This is the beginning of the Odin project, which I will use to learn about web develeopment. By the end of the project, I hope to achieve satisfactory results. For this reason, I will be dedicating a significant amount of time every day to improving my skills in this area of technology.
